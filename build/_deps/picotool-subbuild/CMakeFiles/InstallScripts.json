@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,7 @@
+/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool/picotool
+/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool/picotoolTargets.cmake
+/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool/picotoolTargets-release.cmake
+/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool/picotoolConfig.cmake
+/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool/picotoolConfigVersion.cmake
+/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool/enc_bootloader.elf
+/Users/fletcherrippon/Code/Projects/rpi/pico/pico-2-w/example/build/_deps/picotool/enc_bootloader_mbedtls.elf
